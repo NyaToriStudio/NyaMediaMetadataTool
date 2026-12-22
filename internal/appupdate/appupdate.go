@@ -19,7 +19,7 @@ import (
 )
 
 const (
-	defaultRepository = "stevennight/NyaMediaMetadataTool"
+	defaultRepository = "NyaToriStudio/NyaMediaMetadataTool"
 	maxMetadataBytes  = 2 << 20
 	maxChecksumBytes  = 1 << 20
 	maxInstallerBytes = 512 << 20

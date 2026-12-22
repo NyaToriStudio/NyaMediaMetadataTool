@@ -32,7 +32,7 @@ var (
 	version          = "dev"
 	commit           = "unknown"
 	buildDate        = "unknown"
-	updateRepository = "stevennight/NyaMediaMetadataTool"
+	updateRepository = "NyaToriStudio/NyaMediaMetadataTool"
 )
 
 func main() {

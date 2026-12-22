@@ -65,7 +65,7 @@ docs/
 
 ## 安装
 
-Windows、macOS 和 Linux 安装包发布在 [GitHub Releases](https://github.com/stevennight/NyaMediaMetadataTool/releases/latest)，每个版本附带 `SHA256SUMS`：
+Windows、macOS 和 Linux 安装包发布在 [GitHub Releases](https://github.com/NyaToriStudio/NyaMediaMetadataTool/releases/latest)，每个版本附带 `SHA256SUMS`：
 
 - Windows：`windows-amd64-installer.exe`，当前用户范围的 NSIS 安装包。
 - macOS：`macos-universal.dmg`，同时支持 Intel 和 Apple Silicon。

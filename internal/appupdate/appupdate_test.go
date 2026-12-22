@@ -15,7 +15,7 @@ import (
 
 func TestCheckClassifiesNewerRelease(t *testing.T) {
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if r.URL.Path != "/repos/stevennight/NyaMediaMetadataTool/releases/latest" {
+		if r.URL.Path != "/repos/NyaToriStudio/NyaMediaMetadataTool/releases/latest" {
 			http.NotFound(w, r)
 			return
 		}
@@ -63,7 +63,7 @@ func TestDownloadVerifiesInstallerChecksum(t *testing.T) {
 	assetName := "NyaMediaMetadataTool-1.2.0-windows-amd64-installer.exe"
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		switch r.URL.Path {
-		case "/repos/stevennight/NyaMediaMetadataTool/releases/latest":
+		case "/repos/NyaToriStudio/NyaMediaMetadataTool/releases/latest":
 			fmt.Fprintf(w, `{"tag_name":"v1.2.0","assets":[{"name":%q,"browser_download_url":%q,"size":%d},{"name":"SHA256SUMS","browser_download_url":%q,"size":%d}]}`,
 				assetName, "http://"+r.Host+"/installer", len(installer), "http://"+r.Host+"/checksums", len(checksum)+2+len(assetName)+1)
 		case "/installer":

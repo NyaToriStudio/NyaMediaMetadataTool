@@ -10,7 +10,7 @@ const releaseVersion = process.env.NYAMEDIA_VERSION?.trim() ?? "";
 const buildVersion = releaseVersion || `${sourceVersion}-dev`;
 const commit = process.env.NYAMEDIA_COMMIT?.trim() || "unknown";
 const buildDate = process.env.NYAMEDIA_BUILD_DATE?.trim() || "unknown";
-const repository = process.env.NYAMEDIA_UPDATE_REPOSITORY?.trim() || "stevennight/NyaMediaMetadataTool";
+const repository = process.env.NYAMEDIA_UPDATE_REPOSITORY?.trim() || "NyaToriStudio/NyaMediaMetadataTool";
 const stableVersion = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
 const repositoryPattern = /^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/;
 
